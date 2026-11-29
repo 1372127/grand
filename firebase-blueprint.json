@@ -1,0 +1,61 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "User profile containing authentication, VIP tier, deposit, and balance information",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "username": { "type": "string" },
+        "phone": { "type": "string" },
+        "email": { "type": "string" },
+        "role": { "type": "string" },
+        "balance": { "type": "number" },
+        "totalDeposited": { "type": "number" },
+        "activeTierId": { "type": "string" },
+        "totalClaimed": { "type": "number" },
+        "referralCode": { "type": "string" }
+      },
+      "required": ["id", "username", "phone", "role"]
+    },
+    "DepositRequest": {
+      "title": "DepositRequest",
+      "description": "VIP tier deposit verification submission",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "username": { "type": "string" },
+        "amount": { "type": "number" },
+        "tierId": { "type": "string" },
+        "tierName": { "type": "string" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "number" }
+      },
+      "required": ["id", "userId", "amount", "status"]
+    },
+    "SystemState": {
+      "title": "SystemState",
+      "description": "Master persistent database storage container",
+      "type": "object",
+      "properties": {
+        "version": { "type": "number" },
+        "updatedAt": { "type": "number" }
+      }
+    }
+  },
+  "firestore": {
+    "/system/{stateId}": {
+      "schema": "SystemState",
+      "description": "Persistent cloud system documents"
+    },
+    "/users/{userId}": {
+      "schema": "UserProfile",
+      "description": "Persistent user records"
+    },
+    "/deposits/{depositId}": {
+      "schema": "DepositRequest",
+      "description": "Persistent verification requests"
+    }
+  }
+}

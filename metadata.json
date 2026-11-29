@@ -1,0 +1,7 @@
+{
+  "name": "HERO - Digital VIP & Rewards Platform",
+  "description": "Mobile-first digital products VIP platform featuring 24hr daily claim cycles, Telebirr & Bank payment verification, live admin controls, and referral rewards.",
+  "requestFramePermissions": ["notifications"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

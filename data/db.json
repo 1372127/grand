@@ -1,0 +1,473 @@
+{
+  "users": [
+    {
+      "id": "admin-master-root",
+      "username": "admin",
+      "email": "admin@hero.com",
+      "phone": "0911000000",
+      "password": "spicker",
+      "avatarSeed": "admin",
+      "role": "admin",
+      "registeredAt": 1788499642732,
+      "totalDeposited": 0,
+      "activeTierId": null,
+      "balance": 0,
+      "totalClaimed": 0,
+      "lastClaimTimestamp": null,
+      "claimDayCount": 0,
+      "referralCode": "HEROADMIN",
+      "referredBy": null,
+      "referrals": []
+    },
+    {
+      "payoutStatus": "paid",
+      "isLocked": false,
+      "activeTierId": "hero",
+      "email": "herma@hero.com",
+      "referralCode": "HERO9854",
+      "role": "user",
+      "password": "123456789",
+      "registeredAt": 1789311628506,
+      "claimDayCount": 3,
+      "username": "Herma",
+      "id": "user_1789311628506_66uf",
+      "totalClaimed": 2025,
+      "referredBy": null,
+      "phone": "0985235525",
+      "avatarSeed": "Herma",
+      "referrals": [],
+      "balance": 2025,
+      "totalDeposited": 27000,
+      "lastClaimTimestamp": 1792133161885
+    },
+    {
+      "claimDayCount": 0,
+      "id": "user_1795368369234_hkuz",
+      "totalDeposited": 0,
+      "totalClaimed": 0,
+      "phone": "0992948980",
+      "referralCode": "HERO8552",
+      "balance": 0,
+      "role": "user",
+      "referredBy": null,
+      "activeTierId": null,
+      "username": "biniyam",
+      "lastClaimTimestamp": null,
+      "avatarSeed": "biniyam",
+      "registeredAt": 1795368369234,
+      "referrals": [],
+      "password": "Tes1075$",
+      "email": "biniyam@hero.com"
+    }
+  ],
+  "depositRequests": [
+    {
+      "paymentMethod": "bank",
+      "amount": 3500,
+      "status": "approved",
+      "userPhone": "0997643212",
+      "userId": "user_1790686753941_yang",
+      "createdAt": 1790687217532,
+      "paymentMethodTitle": "Commercial Bank of Ethiopia (CBE)",
+      "senderAccountOrPhone": "adam",
+      "id": "dep_1790687217532_2845",
+      "transactionRef": "VERIFY-217417",
+      "tierName": "Gold VIP",
+      "tierId": "gold",
+      "username": "adam",
+      "adminNote": "Approved by Admin",
+      "approvedAt": 1790687239688
+    },
+    {
+      "senderAccountOrPhone": "Herma",
+      "paymentMethod": "bank",
+      "tierId": "hero",
+      "adminNote": "Receipt or Transaction ID could not be verified.",
+      "amount": 27000,
+      "username": "Herma",
+      "status": "rejected",
+      "id": "dep_1789566671495_9648",
+      "tierName": "Hero Crown VIP",
+      "paymentMethodTitle": "Commercial Bank of Ethiopia (CBE)",
+      "userId": "user_1789311628506_66uf",
+      "transactionRef": "VERIFY-670896",
+      "createdAt": 1789566671495,
+      "userPhone": "0985235525"
+    },
+    {
+      "tierId": "hero",
+      "senderAccountOrPhone": "Herma",
+      "paymentMethodTitle": "Commercial Bank of Ethiopia (CBE)",
+      "approvedAt": 1789311699559,
+      "id": "dep_1789311651357_3345",
+      "adminNote": "Approved by Admin",
+      "tierName": "Hero Crown VIP",
+      "userId": "user_1789311628506_66uf",
+      "transactionRef": "VERIFY-651191",
+      "username": "Herma",
+      "amount": 27000,
+      "paymentMethod": "bank",
+      "createdAt": 1789311651357,
+      "userPhone": "0985235525",
+      "status": "approved"
+    }
+  ],
+  "claimHistory": [
+    {
+      "status": "not_paid",
+      "dayNumber": 3,
+      "id": "claim_1792133161885_ocyh",
+      "timestamp": 1792133161885,
+      "rampFactor": 1,
+      "referralBonus": 0,
+      "amount": 675,
+      "userId": "user_1789311628506_66uf",
+      "baseAmount": 675
+    },
+    {
+      "userId": "user_1789311628506_66uf",
+      "id": "claim_1789566464970_z1k5",
+      "timestamp": 1789566464970,
+      "rampFactor": 1,
+      "dayNumber": 2,
+      "baseAmount": 675,
+      "amount": 675,
+      "status": "not_paid",
+      "referralBonus": 0
+    },
+    {
+      "userId": "user_1789311628506_66uf",
+      "rampFactor": 1,
+      "referralBonus": 0,
+      "id": "claim_1789311737242_alhd",
+      "dayNumber": 1,
+      "amount": 675,
+      "timestamp": 1789311737242,
+      "status": "not_paid",
+      "baseAmount": 675
+    }
+  ],
+  "systemSettings": {
+    "telegramSupportUrl": "https://t.me/+EUhqvH3oQRowYjBk",
+    "paybackDays": 40,
+    "announcePaidMessage": "⚡ Send transfer screenshot to Telegram to activate your VIP tier within minutes!",
+    "referralBonusPerThree": 5,
+    "telegramChannelUrl": "https://t.me/+EUhqvH3oQRowYjBk",
+    "rampUpDays": 10,
+    "supportPhone": "+251 91 122 3344",
+    "profitDays": 30,
+    "announcementBanner": {
+      "actionLabel": "Telegram Support",
+      "text": "",
+      "actionUrl": "https://t.me/+EUhqvH3oQRowYjBk",
+      "enabled": false
+    },
+    "paymentAccounts": [
+      {
+        "id": "bank",
+        "instructions": "Transfer the exact amount via CBE Birr, Mobile Banking, or Branch counter. Take a screenshot of the receipt.",
+        "accountHolder": "HERO DIGITAL VENTURES",
+        "isActive": true,
+        "bankOrProvider": "Commercial Bank of Ethiopia",
+        "name": "Commercial Bank of Ethiopia (CBE)",
+        "badge": "Official Bank",
+        "accountNumber": "1000345678901"
+      },
+      {
+        "instructions": "Open your Telebirr app -> Send Money -> Enter phone number -> Input exact Birr amount -> Take screenshot.",
+        "name": "Telebirr",
+        "accountNumber": "0911223344",
+        "id": "telebirr",
+        "bankOrProvider": "Ethio Telecom Telebirr",
+        "badge": "Instant Transfer",
+        "isActive": true,
+        "accountHolder": "HERO DIGITAL PLATFORM"
+      }
+    ],
+    "telegramHandle": "@HeroSupportAdmin"
+  },
+  "tiers": [
+    {
+      "id": "pearl",
+      "badgeColor": "from-slate-300 to-slate-100 text-slate-900 border-slate-300",
+      "level": 1,
+      "iconName": "Shield",
+      "bgGradient": "from-slate-900/90 via-slate-800/80 to-slate-950",
+      "priceBirr": 600,
+      "perks": [
+        "Daily Claim Base: ~15.00 Birr/day",
+        "40-Day Full Capital Payback cycle",
+        "30-Day Additional Pure Profit period",
+        "Starter Digital Wealth Pack & Guides",
+        "Community Forum Basic Access",
+        "+5 Birr/day per 3 Referrals bonus eligible"
+      ],
+      "tagline": "Starter digital bundle & steady daily rewards",
+      "name": "Pearl VIP"
+    },
+    {
+      "badgeColor": "from-zinc-300 to-zinc-100 text-zinc-900 border-zinc-300",
+      "tagline": "Enhanced digital tools with boosted rewards",
+      "id": "silver",
+      "bgGradient": "from-zinc-900/90 via-slate-800/80 to-zinc-950",
+      "iconName": "Sparkles",
+      "priceBirr": 1500,
+      "level": 2,
+      "name": "Silver VIP",
+      "perks": [
+        "Daily Claim Base: ~37.50 Birr/day",
+        "40-Day Full Capital Payback cycle",
+        "30-Day Pure Profit phase (Total 70 Days)",
+        "Digital E-Commerce & Monetization Guide",
+        "Verified Silver Forum Badge",
+        "+5 Birr/day per 3 Referrals bonus eligible"
+      ]
+    },
+    {
+      "bgGradient": "from-amber-950/60 via-slate-900/90 to-slate-950",
+      "priceBirr": 3500,
+      "iconName": "Flame",
+      "id": "gold",
+      "badgeColor": "from-amber-400 to-yellow-200 text-amber-950 border-amber-400",
+      "recommended": true,
+      "name": "Gold VIP",
+      "perks": [
+        "Daily Claim Base: ~87.50 Birr/day",
+        "40-Day Full Capital Payback cycle",
+        "30-Day Pure Profit phase (Total 70 Days)",
+        "Pro Digital Marketing Assets Bundle",
+        "Telegram Gold Group Access",
+        "+5 Birr/day per 3 Referrals bonus eligible"
+      ],
+      "level": 3,
+      "tagline": "Popular choice with fast payback & priority queue"
+    },
+    {
+      "id": "platinum",
+      "name": "Platinum VIP",
+      "iconName": "Zap",
+      "priceBirr": 7500,
+      "perks": [
+        "Daily Claim Base: ~187.50 Birr/day",
+        "40-Day Full Capital Payback cycle",
+        "30-Day Pure Profit phase (Total 70 Days)",
+        "VIP Telegram Direct Support Line",
+        "Exclusive Platinum Forum Channel",
+        "+5 Birr/day per 3 Referrals bonus eligible"
+      ],
+      "badgeColor": "from-teal-300 to-cyan-100 text-teal-950 border-teal-300",
+      "tagline": "Accelerated digital growth & high daily returns",
+      "level": 4,
+      "bgGradient": "from-teal-950/60 via-slate-900/90 to-slate-950"
+    },
+    {
+      "bgGradient": "from-cyan-950/60 via-slate-900/90 to-slate-950",
+      "badgeColor": "from-cyan-400 to-blue-200 text-cyan-950 border-cyan-400",
+      "iconName": "Gem",
+      "id": "diamond",
+      "priceBirr": 13500,
+      "level": 5,
+      "name": "Diamond VIP",
+      "perks": [
+        "Daily Claim Base: ~337.50 Birr/day",
+        "40-Day Full Capital Payback cycle",
+        "30-Day Pure Profit phase (Total 70 Days)",
+        "Full Digital Entrepreneurship Suite",
+        "Instant Telegram Verification Priority",
+        "+5 Birr/day per 3 Referrals bonus eligible"
+      ],
+      "tagline": "Premium digital elite status with maximum speed"
+    },
+    {
+      "tagline": "Executive VIP digital assets & elite daily yield",
+      "level": 6,
+      "perks": [
+        "Daily Claim Base: ~487.50 Birr/day",
+        "40-Day Full Capital Payback cycle",
+        "30-Day Pure Profit phase (Total 70 Days)",
+        "Executive Leadership Masterclass Bundle",
+        "Exclusive 1-on-1 Admin Telegram Concierge",
+        "+5 Birr/day per 3 Referrals bonus eligible"
+      ],
+      "id": "ruby",
+      "iconName": "Crown",
+      "name": "Ruby VIP",
+      "bgGradient": "from-rose-950/60 via-slate-900/90 to-slate-950",
+      "priceBirr": 19500,
+      "badgeColor": "from-rose-400 to-pink-300 text-rose-950 border-rose-400"
+    },
+    {
+      "name": "Hero Crown VIP",
+      "badgeColor": "from-amber-300 via-orange-400 to-red-400 text-amber-950 border-amber-300",
+      "iconName": "Award",
+      "bgGradient": "from-amber-950/80 via-purple-950/60 to-slate-950",
+      "perks": [
+        "Daily Claim Base: ~675.00 Birr/day",
+        "40-Day Full Capital Payback cycle",
+        "30-Day Pure Profit phase (Total 70 Days)",
+        "All 7 Digital Master Asset Packs Included",
+        "Top Priority Admin Approval Guarantee",
+        "+5 Birr/day per 3 Referrals bonus eligible"
+      ],
+      "id": "hero",
+      "level": 7,
+      "tagline": "The ultimate apex tier for maximum daily earnings",
+      "priceBirr": 27000
+    }
+  ],
+  "forumPosts": [
+    {
+      "id": "post-official-1",
+      "userId": "admin-master-root",
+      "authorName": "HERO Admin",
+      "authorTier": "hero",
+      "category": "announcement",
+      "title": "📢 Welcome to HERO Platform - Official Rules & 40-Day Payback Guide",
+      "content": "Welcome to hero.com! Please review the 40-day payback system + 30-day pure profit mechanism. Remember to send your transfer screenshot with transaction reference to our Telegram @HeroSupportAdmin after submitting any VIP tier purchase.",
+      "likes": [
+        "admin-master-root"
+      ],
+      "comments": [],
+      "createdAt": 1795369598642,
+      "isPinned": true
+    }
+  ],
+  "notifications": [
+    {
+      "userId": "admin",
+      "id": "notif-reg-1795368369234",
+      "title": "👤 New Worldwide User Registered",
+      "createdAt": 1795368369234,
+      "type": "system",
+      "read": false,
+      "message": "biniyam (0992948980) joined HERO Platform."
+    },
+    {
+      "id": "notif-clm-1792133161885",
+      "createdAt": 1792133161885,
+      "type": "claim",
+      "message": "You claimed 675 Birr for Day 3! Next claim unlocks in 24 hours.",
+      "title": "💰 Daily Claim Success!",
+      "read": false,
+      "userId": "user_1789311628506_66uf"
+    },
+    {
+      "id": "notif-rej-1792132983720",
+      "message": "Your deposit of 27000 Birr was rejected: Receipt or Transaction ID could not be verified.",
+      "read": false,
+      "createdAt": 1792132983720,
+      "title": "❌ Deposit Request Rejected",
+      "userId": "user_1789311628506_66uf",
+      "type": "deposit"
+    },
+    {
+      "createdAt": 1790687239688,
+      "type": "deposit",
+      "title": "✅ Deposit Approved & VIP Activated!",
+      "message": "Congratulations adam! Your Gold VIP (3500 Birr) is approved. Daily claims are now ready!",
+      "id": "notif-app-1790687239688",
+      "userId": "user_1790686753941_yang",
+      "read": false
+    },
+    {
+      "read": false,
+      "title": "📥 New Pending Deposit Received",
+      "createdAt": 1790687217532,
+      "message": "adam sent verification for Gold VIP (3500 Birr) via Commercial Bank of Ethiopia (CBE). Ready for approval!",
+      "id": "notif-dep-admin-1790687217532",
+      "userId": "admin",
+      "type": "deposit"
+    },
+    {
+      "read": false,
+      "createdAt": 1790687217532,
+      "title": "⏳ Verification Sent to Admin",
+      "message": "Your deposit request for Gold VIP has been sent to Admin for approval in real time.",
+      "userId": "user_1790686753941_yang",
+      "id": "notif-dep-user-1790687217532",
+      "type": "deposit"
+    },
+    {
+      "title": "👤 New Worldwide User Registered",
+      "id": "notif-reg-1790686753941",
+      "type": "system",
+      "userId": "admin",
+      "createdAt": 1790686753941,
+      "message": "adam (0997643212) joined HERO Platform.",
+      "read": false
+    },
+    {
+      "createdAt": 1789566671495,
+      "read": false,
+      "message": "Herma sent verification for Hero Crown VIP (27000 Birr) via Commercial Bank of Ethiopia (CBE). Ready for approval!",
+      "type": "deposit",
+      "id": "notif-dep-admin-1789566671495",
+      "title": "📥 New Pending Deposit Received",
+      "userId": "admin"
+    },
+    {
+      "createdAt": 1789566671495,
+      "id": "notif-dep-user-1789566671495",
+      "userId": "user_1789311628506_66uf",
+      "read": false,
+      "type": "deposit",
+      "message": "Your deposit request for Hero Crown VIP has been sent to Admin for approval in real time.",
+      "title": "⏳ Verification Sent to Admin"
+    },
+    {
+      "userId": "user_1789311628506_66uf",
+      "read": false,
+      "title": "💰 Daily Claim Success!",
+      "message": "You claimed 675 Birr for Day 2! Next claim unlocks in 24 hours.",
+      "type": "claim",
+      "id": "notif-clm-1789566464970",
+      "createdAt": 1789566464970
+    },
+    {
+      "read": false,
+      "createdAt": 1789311737242,
+      "userId": "user_1789311628506_66uf",
+      "type": "claim",
+      "message": "You claimed 675 Birr for Day 1! Next claim unlocks in 24 hours.",
+      "id": "notif-clm-1789311737242",
+      "title": "💰 Daily Claim Success!"
+    },
+    {
+      "message": "Congratulations Herma! Your Hero Crown VIP (27000 Birr) is approved. Daily claims are now ready!",
+      "type": "deposit",
+      "createdAt": 1789311699559,
+      "title": "✅ Deposit Approved & VIP Activated!",
+      "read": false,
+      "userId": "user_1789311628506_66uf",
+      "id": "notif-app-1789311699559"
+    },
+    {
+      "type": "deposit",
+      "createdAt": 1789311651357,
+      "id": "notif-dep-admin-1789311651357",
+      "title": "📥 New Pending Deposit Received",
+      "read": false,
+      "userId": "admin",
+      "message": "Herma sent verification for Hero Crown VIP (27000 Birr) via Commercial Bank of Ethiopia (CBE). Ready for approval!"
+    },
+    {
+      "read": false,
+      "userId": "user_1789311628506_66uf",
+      "createdAt": 1789311651357,
+      "title": "⏳ Verification Sent to Admin",
+      "message": "Your deposit request for Hero Crown VIP has been sent to Admin for approval in real time.",
+      "id": "notif-dep-user-1789311651357",
+      "type": "deposit"
+    },
+    {
+      "read": false,
+      "userId": "admin",
+      "title": "👤 New Worldwide User Registered",
+      "id": "notif-reg-1789311628506",
+      "createdAt": 1789311628506,
+      "type": "system",
+      "message": "Herma (0985235525) joined HERO Platform."
+    }
+  ],
+  "version": 12
+}
